@@ -19,10 +19,10 @@
     "@openremote/core": "workspace:*",
     "@openremote/model": "workspace:*",
     "@openremote/or-translate": "^1.1.0",
-    "@types/lodash-es": "^4.17.5",
+    "@types/lodash-es": "^4.17.12",
     "lit": "^2.0.2",
-    "lodash-es": "^4.17.15",
-    "moment": "2.29.4"
+    "lodash-es": "^4.18.1",
+    "moment": "2.30.0"
   },
   "devDependencies": {
     "@openremote/util": "workspace:*"
