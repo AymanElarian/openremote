@@ -19,8 +19,8 @@
   "devDependencies": {
     "@openremote/util": "workspace:*",
     "typescript": ">=4.5.2",
-    "webpack": "^5.76.0",
+    "webpack": "^5.104.1",
     "webpack-cli": "^4.9.1",
-    "webpack-dev-server": "^4.5.0"
+    "webpack-dev-server": "^5.2.1"
   }
 }
